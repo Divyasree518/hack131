@@ -1,0 +1,64 @@
+{
+  "heartRate": {
+    "normal": [60, 100],
+    "warning": [100, 110],
+    "critical": [110, null],
+    "reasons": {
+      "normal": "Heart rate within healthy resting range.",
+      "warning": "Elevated heart rate detected - possible stress or early arrhythmia.",
+      "critical": "Tachycardia detected - immediate cardiac evaluation required."
+    },
+    "actions": {
+      "normal": "Monitor",
+      "warning": "Investigate patient activity and prepare ECG.",
+      "critical": "Immediate intervention: Administer oxygen, notify cardiologist."
+    }
+  },
+  "spO2": {
+    "normal": [95, 100],
+    "warning": [92, 95],
+    "critical": [null, 92],
+    "reasons": {
+      "normal": "Excellent oxygenation.",
+      "warning": "Mild hypoxemia - check breathing support.",
+      "critical": "Severe hypoxemia - respiratory distress."
+    },
+    "actions": {
+      "normal": "No action needed",
+      "warning": "Apply supplemental oxygen, reassess.",
+      "critical": "Emergency airway management required."
+    }
+  },
+  "temp": {
+    "normal": [36.1, 37.8],
+    "warning": [37.8, 38.5],
+    "critical": [38.5, null],
+    "reasons": {
+      "normal": "Normal body temperature.",
+      "warning": "Low-grade fever developing.",
+      "critical": "High fever - infection or heatstroke risk."
+    },
+    "actions": {
+      "normal": "Monitor",
+      "warning": "Administer antipyretic, investigate cause.",
+      "critical": "Aggressive cooling, blood cultures, broad antibiotics."
+    }
+  },
+  "riskScore": {
+    "normal": [0, 40],
+    "warning": [40, 75],
+    "critical": [75, 100],
+    "reasons": {
+      "normal": "AI model detects no deterioration pattern.",
+      "warning": "Elevated risk trajectory detected.",
+      "critical": "Critical deterioration imminent."
+    },
+    "actions": {
+      "normal": "Routine monitoring",
+      "warning": "Escalate monitoring, prepare intervention.",
+      "critical": "Rapid response team now."
+    }
+  },
+  "escalation_threshold": 3
+}
+
